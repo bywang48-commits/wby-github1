@@ -1,0 +1,6 @@
+name: wby_big_pipeline_20261222
+sqlType: SparkSql
+engineType: emr_serverless_spark
+engineCluster: serverless_default
+engineQueue: 公共队列-Default
+inputParams: []
